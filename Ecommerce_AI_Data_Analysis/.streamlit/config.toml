@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1E293B"
+borderColor = "#E8EEF8"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#2563EB", "#7C3AED", "#0EA5E9", "#10B981", "#F59E0B", "#EC4899"]
+
+[theme.sidebar]
+backgroundColor = "#172554"
+secondaryBackgroundColor = "#1E3A8A"
+textColor = "#F8FAFC"
+borderColor = "#334155"
+paddingTop = "0.5rem"
+paddingBottom = "1rem"
+
+[server]
+headless = true
