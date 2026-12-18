@@ -1,0 +1,251 @@
+Order_ID,Order_Date,Customer_ID,Category,Product,City,Quantity,Unit_Price,Discount_Percent,Sales,Profit,Payment_Method
+ORD0001,2025-01-01,CUST008,Electronics,Power Bank,Hyderabad,3,2587,5.0,7372.95,1381.8,Cash on Delivery
+ORD0002,2025-01-02,CUST074,Beauty,Shampoo,Delhi,3,675,0.0,2025.0,683.49,Cash on Delivery
+ORD0003,2025-01-03,CUST066,Home & Kitchen,Bedsheet Set,Pune,2,2052,20.0,3283.2,580.92,Cash on Delivery
+ORD0004,2025-01-05,CUST016,Beauty,Moisturizer,Delhi,1,861,15.0,731.85,211.79,UPI
+ORD0005,2025-01-06,CUST026,Home & Kitchen,Mixer Grinder,Pune,3,2670,10.0,7209.0,2625.26,Credit Card
+ORD0006,2025-01-08,CUST053,Beauty,Face Wash,Pune,2,496,10.0,892.8,303.29,Cash on Delivery
+ORD0007,2025-01-09,CUST031,Beauty,Sunscreen,Mumbai,1,606,20.0,484.8,154.44,Debit Card
+ORD0008,2025-01-11,CUST053,Beauty,Face Wash,Mumbai,4,986,15.0,3352.4,659.81,Cash on Delivery
+ORD0009,2025-01-12,CUST053,Home & Kitchen,Bedsheet Set,Chennai,3,704,10.0,1900.8,622.06,Debit Card
+ORD0010,2025-01-14,CUST025,Electronics,Power Bank,Delhi,3,3429,15.0,8743.95,4010.18,Credit Card
+ORD0011,2025-01-15,CUST005,Sports,Yoga Mat,Chennai,2,574,20.0,918.4,295.2,Credit Card
+ORD0012,2025-01-17,CUST033,Home & Kitchen,Coffee Mug,Mumbai,1,2797,10.0,2517.3,507.3,UPI
+ORD0013,2025-01-18,CUST013,Fashion,Sneakers,Chennai,1,1997,15.0,1697.45,468.61,UPI
+ORD0014,2025-01-20,CUST050,Home & Kitchen,Coffee Mug,Chennai,2,1488,15.0,2529.6,835.07,UPI
+ORD0015,2025-01-21,CUST022,Fashion,Sneakers,Mumbai,2,1105,10.0,1989.0,287.68,Cash on Delivery
+ORD0016,2025-01-22,CUST072,Fashion,Backpack,Hyderabad,4,1921,10.0,6915.6,2302.08,UPI
+ORD0017,2025-01-24,CUST060,Beauty,Moisturizer,Bengaluru,4,636,0.0,2544.0,795.2,Credit Card
+ORD0018,2025-01-25,CUST033,Fashion,Backpack,Mumbai,1,508,15.0,431.8,196.22,Credit Card
+ORD0019,2025-01-27,CUST014,Electronics,Smart Watch,Chennai,3,1321,15.0,3368.55,375.34,Debit Card
+ORD0020,2025-01-28,CUST039,Home & Kitchen,Bedsheet Set,Pune,3,324,10.0,874.8,186.33,UPI
+ORD0021,2025-01-30,CUST038,Fashion,T-Shirt,Chennai,3,1270,10.0,3429.0,1378.83,Credit Card
+ORD0022,2025-01-31,CUST071,Home & Kitchen,Coffee Mug,Mumbai,4,320,0.0,1280.0,644.76,Debit Card
+ORD0023,2025-02-02,CUST058,Fashion,Sneakers,Mumbai,3,561,15.0,1430.55,246.3,UPI
+ORD0024,2025-02-03,CUST030,Beauty,Shampoo,Delhi,4,298,10.0,1072.8,209.99,Cash on Delivery
+ORD0025,2025-02-05,CUST021,Sports,Water Bottle,Mumbai,1,1024,20.0,819.2,42.09,UPI
+ORD0026,2025-02-06,CUST060,Home & Kitchen,Mixer Grinder,Mumbai,2,3475,0.0,6950.0,1779.47,Cash on Delivery
+ORD0027,2025-02-08,CUST030,Electronics,Bluetooth Speaker,Hyderabad,2,2058,10.0,3704.4,1723.89,Debit Card
+ORD0028,2025-02-09,CUST066,Fashion,T-Shirt,Hyderabad,1,2385,0.0,2385.0,1191.11,UPI
+ORD0029,2025-02-10,CUST062,Fashion,Backpack,Delhi,3,398,20.0,955.2,34.98,Debit Card
+ORD0030,2025-02-12,CUST054,Home & Kitchen,Mixer Grinder,Mumbai,4,996,0.0,3984.0,2031.02,Debit Card
+ORD0031,2025-02-13,CUST057,Sports,Skipping Rope,Hyderabad,4,1486,0.0,5944.0,1819.67,UPI
+ORD0032,2025-02-15,CUST039,Home & Kitchen,Mixer Grinder,Mumbai,3,1542,0.0,4626.0,1532.38,Cash on Delivery
+ORD0033,2025-02-16,CUST051,Home & Kitchen,Bedsheet Set,Hyderabad,4,330,0.0,1320.0,679.87,UPI
+ORD0034,2025-02-18,CUST064,Beauty,Moisturizer,Bengaluru,1,340,15.0,289.0,83.56,Cash on Delivery
+ORD0035,2025-02-19,CUST019,Sports,Yoga Mat,Hyderabad,3,1474,10.0,3979.8,1215.37,Debit Card
+ORD0036,2025-02-21,CUST034,Sports,Gym Gloves,Chennai,4,798,20.0,2553.6,430.48,Cash on Delivery
+ORD0037,2025-02-22,CUST065,Fashion,T-Shirt,Chennai,3,891,20.0,2138.4,842.69,UPI
+ORD0038,2025-02-24,CUST012,Home & Kitchen,Coffee Mug,Bengaluru,2,2930,20.0,4688.0,270.03,UPI
+ORD0039,2025-02-25,CUST005,Electronics,Smart Watch,Hyderabad,3,1360,15.0,3468.0,1396.86,UPI
+ORD0040,2025-02-27,CUST040,Home & Kitchen,Coffee Mug,Hyderabad,3,1529,20.0,3669.6,280.95,Cash on Delivery
+ORD0041,2025-02-28,CUST046,Home & Kitchen,Mixer Grinder,Mumbai,2,1019,15.0,1732.3,535.25,UPI
+ORD0042,2025-03-01,CUST005,Electronics,Smart Watch,Hyderabad,4,2952,0.0,11808.0,2890.62,UPI
+ORD0043,2025-03-03,CUST062,Sports,Gym Gloves,Bengaluru,4,1483,10.0,5338.8,1411.7,Cash on Delivery
+ORD0044,2025-03-04,CUST037,Beauty,Face Wash,Hyderabad,4,1165,20.0,3728.0,1038.81,Debit Card
+ORD0045,2025-03-06,CUST019,Fashion,T-Shirt,Bengaluru,1,1253,15.0,1065.05,349.24,Credit Card
+ORD0046,2025-03-07,CUST075,Beauty,Moisturizer,Chennai,2,397,15.0,674.9,77.5,Credit Card
+ORD0047,2025-03-09,CUST064,Beauty,Moisturizer,Hyderabad,2,663,5.0,1259.7,429.89,Debit Card
+ORD0048,2025-03-10,CUST068,Electronics,Smart Watch,Chennai,1,3860,10.0,3474.0,1568.73,Debit Card
+ORD0049,2025-03-12,CUST011,Beauty,Face Wash,Mumbai,3,699,15.0,1782.45,175.25,Cash on Delivery
+ORD0050,2025-03-13,CUST021,Home & Kitchen,Coffee Mug,Pune,2,2834,0.0,5668.0,2013.7,UPI
+ORD0051,2025-03-15,CUST037,Home & Kitchen,Coffee Mug,Hyderabad,1,2086,10.0,1877.4,578.93,Cash on Delivery
+ORD0052,2025-03-16,CUST010,Sports,Gym Gloves,Hyderabad,3,1689,20.0,4053.6,1577.64,UPI
+ORD0053,2025-03-18,CUST027,Home & Kitchen,Coffee Mug,Hyderabad,3,2766,15.0,7053.3,859.17,Cash on Delivery
+ORD0054,2025-03-19,CUST012,Beauty,Moisturizer,Bengaluru,4,478,20.0,1529.6,78.54,Credit Card
+ORD0055,2025-03-20,CUST062,Beauty,Moisturizer,Pune,1,1146,5.0,1088.7,391.71,Credit Card
+ORD0056,2025-03-22,CUST068,Beauty,Shampoo,Pune,1,594,5.0,564.3,172.12,UPI
+ORD0057,2025-03-23,CUST066,Home & Kitchen,Coffee Mug,Chennai,1,289,15.0,245.65,87.43,Credit Card
+ORD0058,2025-03-25,CUST009,Fashion,T-Shirt,Pune,1,1434,10.0,1290.6,173.48,Cash on Delivery
+ORD0059,2025-03-26,CUST053,Beauty,Moisturizer,Bengaluru,4,849,0.0,3396.0,1139.22,UPI
+ORD0060,2025-03-28,CUST062,Beauty,Shampoo,Pune,4,625,20.0,2000.0,711.48,Cash on Delivery
+ORD0061,2025-03-29,CUST048,Fashion,Backpack,Chennai,4,312,20.0,998.4,106.72,UPI
+ORD0062,2025-03-31,CUST061,Fashion,Denim Jacket,Hyderabad,1,1772,0.0,1772.0,566.37,Cash on Delivery
+ORD0063,2025-04-01,CUST059,Home & Kitchen,Mixer Grinder,Pune,2,656,10.0,1180.8,317.63,Cash on Delivery
+ORD0064,2025-04-03,CUST057,Home & Kitchen,Mixer Grinder,Hyderabad,4,877,0.0,3508.0,794.68,Debit Card
+ORD0065,2025-04-04,CUST057,Home & Kitchen,Mixer Grinder,Delhi,1,387,10.0,348.3,152.04,UPI
+ORD0066,2025-04-06,CUST051,Beauty,Face Wash,Delhi,2,720,5.0,1368.0,447.99,UPI
+ORD0067,2025-04-07,CUST052,Fashion,Denim Jacket,Pune,3,1220,5.0,3477.0,693.95,UPI
+ORD0068,2025-04-08,CUST011,Home & Kitchen,Coffee Mug,Pune,3,1791,20.0,4298.4,1387.5,Credit Card
+ORD0069,2025-04-10,CUST033,Beauty,Moisturizer,Chennai,4,1170,0.0,4680.0,2237.89,Debit Card
+ORD0070,2025-04-11,CUST018,Beauty,Moisturizer,Delhi,4,651,0.0,2604.0,940.28,Debit Card
+ORD0071,2025-04-13,CUST063,Home & Kitchen,Coffee Mug,Mumbai,3,2370,5.0,6754.5,2266.54,Credit Card
+ORD0072,2025-04-14,CUST071,Home & Kitchen,Coffee Mug,Chennai,3,1916,10.0,5173.2,839.5,Debit Card
+ORD0073,2025-04-16,CUST040,Beauty,Sunscreen,Pune,2,695,5.0,1320.5,641.86,UPI
+ORD0074,2025-04-17,CUST014,Sports,Gym Gloves,Pune,4,734,10.0,2642.4,1017.07,Debit Card
+ORD0075,2025-04-19,CUST013,Sports,Yoga Mat,Hyderabad,2,795,15.0,1351.5,320.74,UPI
+ORD0076,2025-04-20,CUST025,Home & Kitchen,Bedsheet Set,Pune,3,3485,10.0,9409.5,2332.2,Debit Card
+ORD0077,2025-04-22,CUST042,Beauty,Moisturizer,Hyderabad,4,858,15.0,2917.2,1187.34,UPI
+ORD0078,2025-04-23,CUST079,Home & Kitchen,Storage Box,Bengaluru,4,2056,20.0,6579.2,2494.12,Credit Card
+ORD0079,2025-04-25,CUST038,Sports,Water Bottle,Mumbai,2,894,10.0,1609.2,715.7,UPI
+ORD0080,2025-04-26,CUST039,Fashion,Denim Jacket,Hyderabad,4,1690,0.0,6760.0,2409.76,Credit Card
+ORD0081,2025-04-27,CUST052,Electronics,Wireless Earbuds,Hyderabad,2,1747,10.0,3144.6,799.54,Cash on Delivery
+ORD0082,2025-04-29,CUST067,Beauty,Face Wash,Bengaluru,3,1075,20.0,2580.0,615.17,Cash on Delivery
+ORD0083,2025-04-30,CUST068,Beauty,Shampoo,Bengaluru,2,470,0.0,940.0,411.35,Credit Card
+ORD0084,2025-05-02,CUST050,Sports,Skipping Rope,Pune,3,1667,15.0,4250.85,1707.46,Credit Card
+ORD0085,2025-05-03,CUST025,Fashion,Sneakers,Bengaluru,2,1637,10.0,2946.6,826.69,UPI
+ORD0086,2025-05-05,CUST050,Home & Kitchen,Bedsheet Set,Chennai,1,2309,20.0,1847.2,444.3,Cash on Delivery
+ORD0087,2025-05-06,CUST069,Beauty,Shampoo,Bengaluru,3,804,10.0,2170.8,994.58,Debit Card
+ORD0088,2025-05-08,CUST078,Sports,Water Bottle,Hyderabad,3,1751,0.0,5253.0,2389.51,Debit Card
+ORD0089,2025-05-09,CUST062,Sports,Skipping Rope,Chennai,3,265,10.0,715.5,229.28,Cash on Delivery
+ORD0090,2025-05-11,CUST007,Sports,Water Bottle,Bengaluru,2,1469,15.0,2497.3,636.66,Cash on Delivery
+ORD0091,2025-05-12,CUST004,Fashion,Denim Jacket,Chennai,2,824,20.0,1318.4,517.37,Debit Card
+ORD0092,2025-05-14,CUST064,Beauty,Sunscreen,Chennai,3,926,5.0,2639.1,1344.11,UPI
+ORD0093,2025-05-15,CUST054,Electronics,Bluetooth Speaker,Hyderabad,1,4389,5.0,4169.55,2151.62,Credit Card
+ORD0094,2025-05-16,CUST028,Beauty,Shampoo,Chennai,3,585,10.0,1579.5,295.54,Credit Card
+ORD0095,2025-05-18,CUST015,Beauty,Sunscreen,Hyderabad,2,727,20.0,1163.2,468.21,Credit Card
+ORD0096,2025-05-19,CUST033,Home & Kitchen,Coffee Mug,Pune,2,3495,15.0,5941.5,2480.39,Debit Card
+ORD0097,2025-05-21,CUST073,Electronics,Power Bank,Delhi,4,3713,10.0,13366.8,4247.93,UPI
+ORD0098,2025-05-22,CUST036,Electronics,Smart Watch,Chennai,1,988,5.0,938.6,287.11,Credit Card
+ORD0099,2025-05-24,CUST023,Home & Kitchen,Bedsheet Set,Delhi,4,2693,20.0,8617.6,581.59,UPI
+ORD0100,2025-05-25,CUST047,Home & Kitchen,Bedsheet Set,Pune,4,1971,5.0,7489.8,2241.93,Credit Card
+ORD0101,2025-05-27,CUST023,Sports,Yoga Mat,Mumbai,2,1598,0.0,3196.0,1165.61,Cash on Delivery
+ORD0102,2025-05-28,CUST054,Home & Kitchen,Storage Box,Hyderabad,3,1797,10.0,4851.9,976.68,Cash on Delivery
+ORD0103,2025-05-30,CUST052,Fashion,Denim Jacket,Hyderabad,2,676,10.0,1216.8,182.16,Debit Card
+ORD0104,2025-05-31,CUST004,Sports,Water Bottle,Bengaluru,1,364,5.0,345.8,152.44,UPI
+ORD0105,2025-06-02,CUST009,Sports,Water Bottle,Hyderabad,2,281,20.0,449.6,125.39,UPI
+ORD0106,2025-06-03,CUST033,Sports,Skipping Rope,Mumbai,2,830,5.0,1577.0,829.09,UPI
+ORD0107,2025-06-04,CUST027,Home & Kitchen,Storage Box,Bengaluru,1,1901,0.0,1901.0,774.97,Cash on Delivery
+ORD0108,2025-06-06,CUST038,Home & Kitchen,Storage Box,Delhi,3,1298,20.0,3115.2,484.9,UPI
+ORD0109,2025-06-07,CUST057,Beauty,Moisturizer,Bengaluru,1,669,20.0,535.2,200.93,UPI
+ORD0110,2025-06-09,CUST003,Fashion,Sneakers,Hyderabad,1,497,20.0,397.6,155.81,Debit Card
+ORD0111,2025-06-10,CUST001,Home & Kitchen,Mixer Grinder,Bengaluru,1,2168,10.0,1951.2,365.07,Debit Card
+ORD0112,2025-06-12,CUST073,Home & Kitchen,Mixer Grinder,Chennai,4,3030,5.0,11514.0,4242.35,Debit Card
+ORD0113,2025-06-13,CUST064,Sports,Gym Gloves,Mumbai,1,709,10.0,638.1,178.5,UPI
+ORD0114,2025-06-15,CUST028,Home & Kitchen,Bedsheet Set,Hyderabad,3,503,15.0,1282.65,594.12,UPI
+ORD0115,2025-06-16,CUST071,Beauty,Sunscreen,Mumbai,4,1017,0.0,4068.0,1440.22,UPI
+ORD0116,2025-06-18,CUST079,Beauty,Face Wash,Chennai,3,984,0.0,2952.0,1619.7,UPI
+ORD0117,2025-06-19,CUST070,Home & Kitchen,Storage Box,Pune,3,662,0.0,1986.0,740.88,Debit Card
+ORD0118,2025-06-21,CUST053,Electronics,Smart Watch,Mumbai,3,917,5.0,2613.45,616.33,UPI
+ORD0119,2025-06-22,CUST049,Electronics,Bluetooth Speaker,Bengaluru,1,1694,15.0,1439.9,368.16,Credit Card
+ORD0120,2025-06-23,CUST078,Beauty,Sunscreen,Chennai,3,431,15.0,1099.05,338.3,Debit Card
+ORD0121,2025-06-25,CUST008,Sports,Yoga Mat,Bengaluru,1,852,20.0,681.6,48.06,Credit Card
+ORD0122,2025-06-26,CUST016,Electronics,Bluetooth Speaker,Chennai,2,1342,15.0,2281.4,312.78,Cash on Delivery
+ORD0123,2025-06-28,CUST030,Fashion,Sneakers,Pune,2,2235,15.0,3799.5,1025.34,Debit Card
+ORD0124,2025-06-29,CUST072,Beauty,Sunscreen,Chennai,3,616,15.0,1570.8,211.34,Cash on Delivery
+ORD0125,2025-07-01,CUST078,Home & Kitchen,Mixer Grinder,Hyderabad,1,2666,5.0,2532.7,1001.2,Debit Card
+ORD0126,2025-07-02,CUST046,Sports,Gym Gloves,Pune,3,1173,10.0,3167.1,1108.43,Debit Card
+ORD0127,2025-07-04,CUST032,Home & Kitchen,Storage Box,Mumbai,3,889,5.0,2533.65,1218.11,UPI
+ORD0128,2025-07-05,CUST008,Fashion,Backpack,Bengaluru,1,352,0.0,352.0,106.07,Cash on Delivery
+ORD0129,2025-07-07,CUST038,Fashion,T-Shirt,Pune,2,2446,0.0,4892.0,2271.77,UPI
+ORD0130,2025-07-08,CUST009,Electronics,Smart Watch,Pune,1,4825,20.0,3860.0,1286.81,Credit Card
+ORD0131,2025-07-10,CUST078,Fashion,Denim Jacket,Bengaluru,2,1999,15.0,3398.3,341.87,UPI
+ORD0132,2025-07-11,CUST067,Home & Kitchen,Mixer Grinder,Delhi,4,2046,20.0,6547.2,1198.71,Debit Card
+ORD0133,2025-07-12,CUST047,Home & Kitchen,Mixer Grinder,Hyderabad,1,771,5.0,732.45,198.46,Credit Card
+ORD0134,2025-07-14,CUST017,Sports,Water Bottle,Delhi,4,1435,0.0,5740.0,1373.54,UPI
+ORD0135,2025-07-15,CUST015,Fashion,Denim Jacket,Pune,3,1146,15.0,2922.3,905.99,Credit Card
+ORD0136,2025-07-17,CUST027,Electronics,Wireless Earbuds,Hyderabad,4,3754,15.0,12763.6,3375.89,UPI
+ORD0137,2025-07-18,CUST062,Fashion,Sneakers,Mumbai,2,380,0.0,760.0,288.17,Credit Card
+ORD0138,2025-07-20,CUST010,Home & Kitchen,Coffee Mug,Pune,2,1662,5.0,3157.8,617.46,Credit Card
+ORD0139,2025-07-21,CUST021,Sports,Gym Gloves,Delhi,1,532,0.0,532.0,287.32,UPI
+ORD0140,2025-07-23,CUST032,Electronics,Power Bank,Bengaluru,1,2082,20.0,1665.6,363.26,UPI
+ORD0141,2025-07-24,CUST013,Sports,Gym Gloves,Hyderabad,1,950,20.0,760.0,43.87,Credit Card
+ORD0142,2025-07-26,CUST060,Home & Kitchen,Mixer Grinder,Hyderabad,4,2831,0.0,11324.0,3262.45,UPI
+ORD0143,2025-07-27,CUST079,Fashion,Denim Jacket,Chennai,3,931,10.0,2513.7,997.95,UPI
+ORD0144,2025-07-29,CUST032,Fashion,T-Shirt,Bengaluru,4,1254,10.0,4514.4,731.28,Credit Card
+ORD0145,2025-07-30,CUST038,Home & Kitchen,Coffee Mug,Bengaluru,3,2394,0.0,7182.0,1698.4,Credit Card
+ORD0146,2025-07-31,CUST036,Home & Kitchen,Mixer Grinder,Hyderabad,1,2999,20.0,2399.2,166.38,Debit Card
+ORD0147,2025-08-02,CUST075,Fashion,Denim Jacket,Hyderabad,2,1952,5.0,3708.8,1480.04,Debit Card
+ORD0148,2025-08-03,CUST072,Fashion,T-Shirt,Mumbai,4,628,15.0,2135.2,657.22,Debit Card
+ORD0149,2025-08-05,CUST008,Home & Kitchen,Bedsheet Set,Pune,3,1680,20.0,4032.0,653.83,Debit Card
+ORD0150,2025-08-06,CUST062,Beauty,Sunscreen,Hyderabad,2,995,0.0,1990.0,529.32,UPI
+ORD0151,2025-08-08,CUST023,Sports,Skipping Rope,Chennai,1,421,5.0,399.95,116.76,Cash on Delivery
+ORD0152,2025-08-09,CUST049,Beauty,Face Wash,Mumbai,4,957,10.0,3445.2,1400.34,Debit Card
+ORD0153,2025-08-11,CUST002,Electronics,Smart Watch,Hyderabad,3,4897,10.0,13221.9,4671.44,Cash on Delivery
+ORD0154,2025-08-12,CUST026,Sports,Skipping Rope,Hyderabad,2,1566,5.0,2975.4,1003.18,Credit Card
+ORD0155,2025-08-14,CUST073,Home & Kitchen,Coffee Mug,Chennai,4,1043,20.0,3337.6,299.15,Cash on Delivery
+ORD0156,2025-08-15,CUST037,Electronics,Bluetooth Speaker,Bengaluru,4,3988,15.0,13559.2,5116.21,Debit Card
+ORD0157,2025-08-17,CUST018,Beauty,Moisturizer,Mumbai,2,530,5.0,1007.0,244.54,Cash on Delivery
+ORD0158,2025-08-18,CUST067,Home & Kitchen,Mixer Grinder,Hyderabad,2,1342,0.0,2684.0,1353.68,Cash on Delivery
+ORD0159,2025-08-19,CUST013,Beauty,Face Wash,Delhi,1,450,20.0,360.0,94.71,Debit Card
+ORD0160,2025-08-21,CUST063,Sports,Gym Gloves,Delhi,2,420,10.0,756.0,302.98,Cash on Delivery
+ORD0161,2025-08-22,CUST034,Fashion,Backpack,Mumbai,2,1863,0.0,3726.0,1370.34,Debit Card
+ORD0162,2025-08-24,CUST041,Fashion,Backpack,Hyderabad,4,302,0.0,1208.0,626.45,Debit Card
+ORD0163,2025-08-25,CUST005,Electronics,Power Bank,Hyderabad,2,2068,5.0,3929.2,1150.44,Credit Card
+ORD0164,2025-08-27,CUST026,Fashion,Denim Jacket,Hyderabad,3,2293,5.0,6535.05,1739.62,Cash on Delivery
+ORD0165,2025-08-28,CUST008,Electronics,Smart Watch,Mumbai,1,4540,20.0,3632.0,1358.99,Debit Card
+ORD0166,2025-08-30,CUST062,Fashion,Sneakers,Delhi,3,798,20.0,1915.2,810.38,Debit Card
+ORD0167,2025-08-31,CUST066,Beauty,Shampoo,Delhi,2,218,5.0,414.2,140.46,Cash on Delivery
+ORD0168,2025-09-02,CUST060,Electronics,Wireless Earbuds,Bengaluru,2,2396,5.0,4552.4,1598.71,Cash on Delivery
+ORD0169,2025-09-03,CUST060,Beauty,Moisturizer,Hyderabad,2,806,15.0,1370.2,581.54,UPI
+ORD0170,2025-09-05,CUST079,Fashion,Sneakers,Chennai,1,396,15.0,336.6,140.47,Debit Card
+ORD0171,2025-09-06,CUST069,Electronics,Smart Watch,Bengaluru,4,2389,20.0,7644.8,2738.18,UPI
+ORD0172,2025-09-07,CUST044,Home & Kitchen,Coffee Mug,Delhi,4,2637,15.0,8965.8,1335.16,Debit Card
+ORD0173,2025-09-09,CUST021,Home & Kitchen,Mixer Grinder,Mumbai,3,2205,15.0,5622.75,1732.09,Cash on Delivery
+ORD0174,2025-09-10,CUST042,Electronics,Power Bank,Delhi,2,3113,0.0,6226.0,2777.62,Debit Card
+ORD0175,2025-09-12,CUST071,Beauty,Sunscreen,Hyderabad,4,159,10.0,572.4,150.56,UPI
+ORD0176,2025-09-13,CUST005,Sports,Gym Gloves,Delhi,1,1696,10.0,1526.4,642.77,Debit Card
+ORD0177,2025-09-15,CUST017,Home & Kitchen,Mixer Grinder,Bengaluru,2,945,10.0,1701.0,586.84,UPI
+ORD0178,2025-09-16,CUST005,Electronics,Wireless Earbuds,Delhi,3,4399,5.0,12537.15,5042.15,Credit Card
+ORD0179,2025-09-18,CUST008,Sports,Skipping Rope,Pune,2,1687,15.0,2867.9,1230.02,UPI
+ORD0180,2025-09-19,CUST065,Home & Kitchen,Coffee Mug,Pune,2,3020,0.0,6040.0,2273.46,Cash on Delivery
+ORD0181,2025-09-21,CUST046,Home & Kitchen,Mixer Grinder,Chennai,1,1302,0.0,1302.0,369.71,UPI
+ORD0182,2025-09-22,CUST031,Sports,Gym Gloves,Hyderabad,2,1753,20.0,2804.8,767.17,Debit Card
+ORD0183,2025-09-24,CUST069,Home & Kitchen,Mixer Grinder,Bengaluru,3,877,15.0,2236.35,540.73,Credit Card
+ORD0184,2025-09-25,CUST074,Beauty,Moisturizer,Hyderabad,2,547,20.0,875.2,241.56,Credit Card
+ORD0185,2025-09-26,CUST044,Fashion,T-Shirt,Chennai,4,1144,5.0,4347.2,1803.69,Credit Card
+ORD0186,2025-09-28,CUST031,Electronics,Smart Watch,Hyderabad,3,1106,20.0,2654.4,926.39,Debit Card
+ORD0187,2025-09-29,CUST048,Beauty,Shampoo,Chennai,3,1169,0.0,3507.0,1154.67,UPI
+ORD0188,2025-10-01,CUST001,Beauty,Shampoo,Chennai,4,1117,20.0,3574.4,1506.97,Debit Card
+ORD0189,2025-10-02,CUST040,Sports,Skipping Rope,Delhi,1,1563,5.0,1484.85,541.27,UPI
+ORD0190,2025-10-04,CUST045,Home & Kitchen,Storage Box,Hyderabad,4,3105,20.0,9936.0,3238.98,UPI
+ORD0191,2025-10-05,CUST077,Home & Kitchen,Storage Box,Chennai,1,1993,0.0,1993.0,533.4,UPI
+ORD0192,2025-10-07,CUST065,Sports,Skipping Rope,Mumbai,4,361,5.0,1371.8,492.43,Debit Card
+ORD0193,2025-10-08,CUST033,Beauty,Shampoo,Chennai,3,1131,0.0,3393.0,1733.58,Cash on Delivery
+ORD0194,2025-10-10,CUST002,Fashion,Denim Jacket,Bengaluru,1,1853,0.0,1853.0,700.9,Credit Card
+ORD0195,2025-10-11,CUST049,Home & Kitchen,Coffee Mug,Bengaluru,3,2422,15.0,6176.1,2810.26,Credit Card
+ORD0196,2025-10-13,CUST028,Sports,Skipping Rope,Bengaluru,4,501,10.0,1803.6,837.78,Cash on Delivery
+ORD0197,2025-10-14,CUST052,Electronics,Smart Watch,Chennai,1,4178,10.0,3760.2,678.65,Debit Card
+ORD0198,2025-10-15,CUST079,Fashion,T-Shirt,Bengaluru,1,1101,5.0,1045.95,202.17,UPI
+ORD0199,2025-10-17,CUST074,Fashion,Backpack,Chennai,3,1448,5.0,4126.8,971.46,UPI
+ORD0200,2025-10-18,CUST073,Fashion,Sneakers,Hyderabad,1,2361,0.0,2361.0,856.43,Credit Card
+ORD0201,2025-10-20,CUST015,Beauty,Moisturizer,Mumbai,4,453,15.0,1540.2,553.76,Cash on Delivery
+ORD0202,2025-10-21,CUST078,Electronics,Wireless Earbuds,Delhi,3,4429,0.0,13287.0,3615.25,Cash on Delivery
+ORD0203,2025-10-23,CUST072,Beauty,Face Wash,Delhi,4,557,20.0,1782.4,65.29,Debit Card
+ORD0204,2025-10-24,CUST031,Beauty,Moisturizer,Hyderabad,2,443,0.0,886.0,461.06,UPI
+ORD0205,2025-10-26,CUST003,Home & Kitchen,Storage Box,Chennai,3,3274,0.0,9822.0,4891.53,UPI
+ORD0206,2025-10-27,CUST078,Fashion,Denim Jacket,Bengaluru,4,1143,20.0,3657.6,1243.59,UPI
+ORD0207,2025-10-29,CUST073,Fashion,Sneakers,Bengaluru,4,626,5.0,2378.8,808.09,Debit Card
+ORD0208,2025-10-30,CUST075,Beauty,Face Wash,Pune,3,834,15.0,2126.7,713.55,UPI
+ORD0209,2025-11-01,CUST061,Home & Kitchen,Mixer Grinder,Delhi,2,3323,5.0,6313.7,2137.64,UPI
+ORD0210,2025-11-02,CUST019,Beauty,Moisturizer,Chennai,1,320,20.0,256.0,35.77,UPI
+ORD0211,2025-11-03,CUST042,Beauty,Shampoo,Chennai,4,768,10.0,2764.8,867.21,Credit Card
+ORD0212,2025-11-05,CUST006,Fashion,Denim Jacket,Mumbai,1,1427,20.0,1141.6,220.22,UPI
+ORD0213,2025-11-06,CUST071,Beauty,Sunscreen,Hyderabad,3,168,10.0,453.6,147.7,UPI
+ORD0214,2025-11-08,CUST051,Sports,Gym Gloves,Hyderabad,3,885,10.0,2389.5,444.56,Debit Card
+ORD0215,2025-11-09,CUST030,Fashion,T-Shirt,Bengaluru,2,2011,15.0,3418.7,1044.61,Cash on Delivery
+ORD0216,2025-11-11,CUST059,Fashion,Backpack,Delhi,1,1377,10.0,1239.3,560.05,UPI
+ORD0217,2025-11-12,CUST009,Fashion,Backpack,Hyderabad,1,794,10.0,714.6,106.8,UPI
+ORD0218,2025-11-14,CUST061,Fashion,Sneakers,Chennai,2,1021,15.0,1735.7,339.6,UPI
+ORD0219,2025-11-15,CUST025,Beauty,Moisturizer,Hyderabad,4,558,5.0,2120.4,1022.25,Debit Card
+ORD0220,2025-11-17,CUST060,Sports,Skipping Rope,Mumbai,1,1451,10.0,1305.9,262.67,Credit Card
+ORD0221,2025-11-18,CUST037,Home & Kitchen,Storage Box,Hyderabad,2,1422,5.0,2701.8,1054.04,UPI
+ORD0222,2025-11-20,CUST035,Sports,Gym Gloves,Chennai,1,409,0.0,409.0,184.06,Credit Card
+ORD0223,2025-11-21,CUST051,Sports,Yoga Mat,Bengaluru,3,996,15.0,2539.8,340.13,Cash on Delivery
+ORD0224,2025-11-22,CUST037,Home & Kitchen,Coffee Mug,Hyderabad,2,3202,5.0,6083.8,3030.5,UPI
+ORD0225,2025-11-24,CUST044,Home & Kitchen,Bedsheet Set,Chennai,2,1573,15.0,2674.1,389.85,UPI
+ORD0226,2025-11-25,CUST069,Beauty,Face Wash,Pune,1,959,15.0,815.15,101.97,Credit Card
+ORD0227,2025-11-27,CUST028,Electronics,Smart Watch,Bengaluru,3,1852,10.0,5000.4,1478.95,Credit Card
+ORD0228,2025-11-28,CUST032,Fashion,Sneakers,Pune,1,1942,15.0,1650.7,242.25,Debit Card
+ORD0229,2025-11-30,CUST073,Beauty,Face Wash,Mumbai,3,1178,20.0,2827.2,1073.56,Debit Card
+ORD0230,2025-12-01,CUST021,Sports,Gym Gloves,Chennai,2,1743,10.0,3137.4,1074.09,Credit Card
+ORD0231,2025-12-03,CUST066,Beauty,Moisturizer,Hyderabad,4,757,15.0,2573.8,998.29,UPI
+ORD0232,2025-12-04,CUST041,Home & Kitchen,Coffee Mug,Hyderabad,2,375,20.0,600.0,62.04,UPI
+ORD0233,2025-12-06,CUST016,Electronics,Smart Watch,Delhi,2,3912,0.0,7824.0,3244.49,Credit Card
+ORD0234,2025-12-07,CUST033,Beauty,Shampoo,Mumbai,3,290,0.0,870.0,362.7,Cash on Delivery
+ORD0235,2025-12-09,CUST037,Electronics,Wireless Earbuds,Mumbai,4,3838,10.0,13816.8,5892.32,UPI
+ORD0236,2025-12-10,CUST064,Home & Kitchen,Bedsheet Set,Bengaluru,1,2837,10.0,2553.3,1027.59,Credit Card
+ORD0237,2025-12-11,CUST018,Electronics,Smart Watch,Bengaluru,2,1280,20.0,2048.0,180.73,Credit Card
+ORD0238,2025-12-13,CUST017,Fashion,Sneakers,Bengaluru,1,2030,0.0,2030.0,501.94,Cash on Delivery
+ORD0239,2025-12-14,CUST025,Fashion,Denim Jacket,Bengaluru,1,1450,10.0,1305.0,356.35,Cash on Delivery
+ORD0240,2025-12-16,CUST035,Beauty,Face Wash,Mumbai,1,261,20.0,208.8,15.84,Debit Card
+ORD0241,2025-12-17,CUST010,Sports,Skipping Rope,Mumbai,1,660,10.0,594.0,245.09,Debit Card
+ORD0242,2025-12-19,CUST073,Beauty,Sunscreen,Hyderabad,3,1023,20.0,2455.2,824.27,Debit Card
+ORD0243,2025-12-20,CUST076,Fashion,Backpack,Hyderabad,2,2052,10.0,3693.6,869.2,Cash on Delivery
+ORD0244,2025-12-22,CUST078,Electronics,Power Bank,Bengaluru,2,2213,0.0,4426.0,2297.29,Credit Card
+ORD0245,2025-12-23,CUST078,Beauty,Shampoo,Hyderabad,1,780,15.0,663.0,84.58,Credit Card
+ORD0246,2025-12-25,CUST066,Fashion,Denim Jacket,Delhi,1,817,20.0,653.6,279.36,UPI
+ORD0247,2025-12-26,CUST028,Sports,Skipping Rope,Hyderabad,2,288,10.0,518.4,94.76,UPI
+ORD0248,2025-12-28,CUST021,Sports,Water Bottle,Mumbai,2,1399,10.0,2518.2,458.93,Debit Card
+ORD0249,2025-12-29,CUST020,Beauty,Shampoo,Delhi,2,580,15.0,986.0,375.67,UPI
+ORD0250,2025-12-31,CUST042,Fashion,Denim Jacket,Pune,2,537,20.0,859.2,207.15,Credit Card
