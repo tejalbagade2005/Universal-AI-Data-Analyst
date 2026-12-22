@@ -1,44 +1,47 @@
-Create a professional, attractive and concise README.md file for my existing GitHub project.
+An interactive data analysis dashboard built using Python and Streamlit. Upload CSV or Excel files, explore datasets, clean data, create visualizations, and generate useful insights in one place.
+- 📂 Upload CSV and Excel datasets.
+- 📊 Interactive business dashboard and KPI cards.
+- 🔍 Explore datasets and statistical summaries.
+- 🧹 Detect missing values and duplicate records.
+- 📈 Create interactive data visualizations.
+- 🤖 Generate data-driven insights.
+- 📥 Download analysis reports.
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Plotly
+- Matplotlib
+- Seaborn
+- CSS
+1. Clone Repository
+```
+git clone https://github.com/tejalbagade2005/Universal-AI-Data-Analyst.git
+```
+2. Install Dependencies
+```
+pip install -r requirements.txt
+```
+3. Run Application
+```
+streamlit run app.py
+```
+Open: http://localhost:8503
+```
+Universal-AI-Data-Analyst/
+├── app.py
+├── utils.py
+├── utils_universal.py
+├── assets/
+├── data/
+├── requirements.txt
+└── README.md
+```
+To simplify data analysis by allowing users to upload different datasets and automatically explore, clean, visualize, and understand their data through an interactive dashboard.
+Tejal Bagade
 
-Project Name: Universal AI Data Analyst
+GitHub: [tejalbagade2005](https://github.com/tejalbagade2005)
 
-GitHub Repository:
-https://github.com/tejalbagade2005/Universal-AI-Data-Analyst
+⭐ If you like this project, don't forget to give it a star!
 
-Project Description:
-An interactive Python and Streamlit-based Data Analysis Dashboard where users can upload CSV and Excel datasets, explore data, clean missing values, create visualizations and generate meaningful insights.
-
-IMPORTANT INSTRUCTIONS:
-
-1. First inspect my existing project files and understand the actual features.
-2. Create or update the existing README.md file.
-3. Keep the README short, clean, professional and attractive.
-4. Do not include unnecessary long explanations.
-
-Include these sections:
-
-- Project Title and Short Introduction
-- Project Overview
-- Key Features
-- Technologies Used
-- Project Folder Structure (based on actual files)
-- Installation and Setup
-- How to Run the Application
-- Dashboard Screenshot Section
-- Author Information
-
-Add attractive GitHub badges for Python, Streamlit and Pandas.
-
-Use simple English, professional Markdown formatting, suitable emojis and clean headings.
-
-Mention support for different CSV and Excel datasets.
-
-Do not claim features that are not actually implemented in my project.
-
-Do not modify app.py, utils.py or any other application code.
-
-Only create or update README.md.
-
-Make the README suitable for a professional GitHub portfolio and recruiters.
-
-Finally, show me the completed README content.
+Made with Python & ❤️
